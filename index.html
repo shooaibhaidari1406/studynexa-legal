@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — StudyNexa</title>
+  <meta name="description" content="Privacy Policy for the StudyNexa Android app, published by Haidari Technologies.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">StudyNexa</a>
+      <nav aria-label="Legal pages">
+        <a href="index.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap legal">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective date:</strong> 28 November 2026</p>
+    <p class="meta"><strong>App:</strong> StudyNexa (Android), published by Haidari Technologies</p>
+    <p class="meta"><strong>Data controller:</strong> Sajad Hussain Azizi, France</p>
+    <p class="meta"><strong>Privacy contact:</strong> <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a></p>
+
+    <p>
+      This Privacy Policy explains how StudyNexa (“StudyNexa”, “we”, “us”) handles
+      information in the StudyNexa Android app, the Supabase backend used by the app,
+      and these public legal pages. StudyNexa is designed to work local-first: the core
+      notes, planner, focus timer, document tools and flashcard features can be used
+      without an account and without uploading private study content.
+    </p>
+    <p>
+      The app is published on Google Play by <strong>Haidari Technologies</strong>.
+      The data controller is <strong>Sajad Hussain Azizi</strong>, France. If you have a
+      privacy question or request, contact us at
+      <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>.
+    </p>
+
+    <h2>1. Data stored on your device</h2>
+    <p>
+      StudyNexa stores the following on your device: subjects, schedule entries, tasks,
+      exams, reminders, notes, flashcard decks and cards, study sessions, progress
+      statistics, app settings, and PDFs, scanned images, selected photos or OCR text
+      that you create or import. This data is stored in the app’s private storage.
+    </p>
+    <p>
+      You can delete local data in the app’s settings or by uninstalling the app.
+      Imported files may remain accessible through the app until you delete them.
+    </p>
+
+    <h2>2. Guest Mode and optional analytics</h2>
+    <p>
+      You can use the core features as a guest. Guest data stays on your device. If you
+      enable optional anonymous analytics, StudyNexa may send allow-listed event names
+      and feature keys, app version, platform, calendar activity date, and a random
+      installation identifier that the server hashes with SHA-256.
+    </p>
+    <p>
+      This analytics pipeline is not used to collect note text, document contents, OCR
+      output, flashcard answers, AI prompts or replies, precise location, contacts, or
+      advertising identifiers. Analytics are off by default and can be turned off at
+      any time. Aggregate analytics are retained for up to 24 months.
+    </p>
+
+    <h2>3. Account data</h2>
+    <p>
+      If you create an account, Supabase Auth processes your email address,
+      authentication identifiers and metadata. You may provide a display name.
+      Passwords are handled by Supabase Auth and are not stored by StudyNexa
+      application tables. Google or Facebook sign-in identity tokens are verified
+      server-side; StudyNexa never receives your social-network password.
+    </p>
+    <p>
+      We use account data to authenticate you, isolate your data with row-level
+      security, apply AI quotas, verify purchases and entitlements, and provide support.
+      We do not sell personal data.
+    </p>
+
+    <h2>4. Optional cloud backup</h2>
+    <p>
+      Cloud backup is off by default. If you explicitly enable it and choose to back up,
+      a structured snapshot of planner, tasks, exams, reminders, notes, flashcard data
+      and study sessions is stored in a private Supabase row protected by row-level
+      security. PDFs, images and flashcard images are not uploaded by this version.
+      Restore inserts missing items and does not silently overwrite existing local
+      records; conflicts are reported and kept local. Deletions are not automatically
+      synchronized in this version. You can turn cloud backup off and delete cloud data
+      through account deletion.
+    </p>
+
+    <h2>5. AI features</h2>
+    <p>
+      AI features are optional and may be unavailable while the AI service is being
+      configured. When AI is enabled, only the text you explicitly approve is
+      transmitted to StudyNexa’s Supabase Edge Function and then to the configured AI
+      provider. The provider API key is stored
+      only in server-side secrets and is never included in the Android app, APK, AAB or
+      public website. We do not write prompts or source documents to app analytics or
+      logs. Token usage and estimated cost metadata are recorded for quotas and owner
+      reporting. Conversations are not saved unless you explicitly save them to Notes.
+      AI output can be inaccurate; verify important facts.
+    </p>
+    <p>
+      <strong>AI provider:</strong> no live provider is configured in the current
+      release. Before enabling AI, we will update this policy to name the provider, its
+      processing region and its retention terms, and to describe the applicable data
+      processing agreement.
+    </p>
+    <p>
+      If you use the in-app report/flag control after AI is enabled, the report reason,
+      optional details and (only if you enable it) an excerpt of the AI response are
+      stored for developer moderation. This report is not sent to the AI provider and is
+      not used for advertising. It is visible only to the owner through the
+      service-role admin console. Reports are retained for up to 24 months for
+      moderation and legal-compliance purposes, unless a longer period is required by
+      law.
+    </p>
+
+    <h2>6. Advertising and consent</h2>
+    <p>
+      The free app may display banner or optional rewarded ads through Google AdMob.
+      Google’s User Messaging Platform obtains and refreshes consent where required
+      (including the EEA, UK and other applicable regions). The app checks
+      <code>canRequestAds()</code> and respects your choices. Ads are not shown during
+      scanning, PDF export, in-progress focus sessions or important forms. Premium
+      removes ads. Rewarded ads are optional. Advertising and device identifiers are
+      handled by Google’s SDKs according to your consent and Google’s policies. The
+      StudyNexa backend does not fabricate ad revenue or impressions.
+    </p>
+
+    <h2>7. Purchases</h2>
+    <p>
+      Google Play processes payments and handles payment data. StudyNexa does not
+      receive your card details. Purchase tokens are verified server-side using the
+      Google Play Developer API before entitlements are granted or acknowledged.
+      Pending or unverified purchases grant nothing. Financial purchase records may be
+      retained in de-identified form after account deletion where required for tax,
+      accounting, fraud prevention or legal compliance. Active subscriptions are
+      managed and cancelled through Google Play; account deletion does not cancel
+      billing.
+    </p>
+
+    <h2>8. Owner administration</h2>
+    <p>
+      A single owner uses a separate dashboard protected by server-side UUID
+      verification and mandatory TOTP MFA. Aggregate metrics and masked account support
+      metadata are visible. The owner cannot browse private PDFs, notes, flashcard
+      answers or AI conversations. The service-role credential exists only on the
+      server.
+    </p>
+
+    <h2>9. Service providers and sharing</h2>
+    <ul>
+      <li>Supabase — database, authentication, storage and Edge Functions (processor).</li>
+      <li>Google — Play Billing, AdMob/UMP, Google Sign-In and Android services.</li>
+      <li>Facebook — only if you choose Facebook sign-in.</li>
+      <li>AI provider — only text you explicitly approve for AI, through Supabase, after AI is enabled.</li>
+      <li>Hosting provider — serves these public legal pages and processes HTTP requests.</li>
+    </ul>
+    <p>
+      We do not sell personal data. We may disclose data if legally required, to protect
+      rights or safety, or in a business transfer subject to this policy. Retention
+      differs by provider; review their terms.
+    </p>
+
+    <h2>10. Retention</h2>
+    <ul>
+      <li>Local data: until you delete it or uninstall the app.</li>
+      <li>Cloud account content: while your account exists or until a deletion request is processed. Verified deletion requests are processed within 30 days.</li>
+      <li>Purchase and entitlement records: as required for tax, accounting, fraud prevention or legal compliance, de-identified where possible.</li>
+      <li>Backups: limited operational retention; secure deletion after the documented period.</li>
+      <li>Analytics aggregates: up to 24 months.</li>
+      <li>AI prompts: not persisted by StudyNexa; provider retention is governed by the provider’s terms once AI is enabled.</li>
+      <li>AI moderation reports: up to 24 months, unless a longer period is required by law.</li>
+    </ul>
+
+    <h2>11. Security</h2>
+    <p>
+      We use HTTPS, Android Keystore token encryption, Supabase row-level security,
+      server-side secrets, input validation, rate limits, server-side purchase
+      verification and MFA for the owner dashboard. No method is perfectly secure.
+      Report vulnerabilities to
+      <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>.
+    </p>
+
+    <h2>12. Your rights and choices</h2>
+    <p>
+      Depending on your jurisdiction, you may have rights to access, correct, delete,
+      restrict or object to processing, data portability, and to lodge a complaint with
+      a supervisory authority. Use in-app settings, cloud deletion, the public deletion
+      page, or contact
+      <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>.
+      You can use Guest Mode, disable analytics, avoid cloud backup and AI, or deny
+      notification permission. Legal rights are not conditioned on using optional
+      features.
+    </p>
+
+    <h2>13. Children</h2>
+    <p>
+      StudyNexa is not directed to children under 13. We do not knowingly collect
+      personal information from children under 13. AI chat is not intended for
+      children. If you believe a child under 13 has provided personal information,
+      contact us at
+      <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a> and we
+      will take appropriate steps to delete it.
+    </p>
+
+    <h2>14. International transfers</h2>
+    <p>
+      Our service providers may process data in the European Union, the United States
+      and other countries where they operate. Where required, we rely on appropriate
+      safeguards such as standard contractual clauses or an applicable adequacy
+      decision. The region used for the Supabase project and the providers’ processing
+      locations may affect where data is stored. Contact us for more information.
+    </p>
+
+    <h2>15. Changes</h2>
+    <p>
+      Material changes will be reflected in the effective date and, where appropriate,
+      notified in the app. Continued use after an update may constitute acceptance
+      where permitted by law.
+    </p>
+
+    <h2>16. Contact</h2>
+    <p>
+      <strong>Data controller:</strong> Sajad Hussain Azizi, France<br>
+      <strong>App publisher:</strong> Haidari Technologies<br>
+      <strong>Email:</strong> <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>
+    </p>
+    <p>
+      If you are in the European Union or the United Kingdom, you may also have the
+      right to lodge a complaint with your local data protection authority.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> StudyNexa — Haidari Technologies</span>
+      <span>
+        <a href="index.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete account</a>
+      </span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
