@@ -3,92 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Delete your account — StudyNexa</title>
-  <meta name="description" content="How to delete your StudyNexa account and associated cloud data.">
+  <title>Delete your data — StudyNexa</title>
+  <meta name="description" content="How to delete StudyNexa local data. This release has no user account.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">StudyNexa</a>
+      <a class="brand" href="home.html">StudyNexa</a>
       <nav aria-label="Legal pages">
+        <a href="home.html">Home</a>
         <a href="index.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="delete-account.html" aria-current="page">Delete account</a>
+        <a href="delete-account.html" aria-current="page">Delete data</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap legal">
-    <p class="eyebrow">Account</p>
-    <h1>Delete your StudyNexa account</h1>
+    <p class="eyebrow">Data</p>
+    <h1>Delete your StudyNexa data</h1>
     <p class="lead">
-      You can delete your account and its associated cloud data. Local notes and files
-      on your device are separate; uninstall the app or clear its storage to remove them.
+      This release is local-only and has no user account or cloud data. Your notes,
+      planner, PDFs, flashcards and settings are stored on your device.
     </p>
 
-    <h2>Option 1 — In the app</h2>
+    <h2>Delete local data</h2>
     <ol>
-      <li>Open StudyNexa and sign in.</li>
-      <li>Go to <strong>Profile → Settings → Data &amp; account deletion</strong>.</li>
-      <li>Confirm the deletion request.</li>
+      <li>Open StudyNexa.</li>
+      <li>Go to <strong>Profile → Settings → Data</strong>.</li>
+      <li>Choose <strong>Delete all local data</strong>.</li>
     </ol>
     <p>
-      The app revokes your session and requests deletion of your cloud account data.
-      Local-only data remains on the device until you clear app storage or uninstall.
+      You can also clear the app’s storage in Android Settings, or uninstall the app.
+      Uninstalling removes app-private data; exported files or files you saved elsewhere
+      remain in those locations until you delete them.
     </p>
 
-    <h2>Option 2 — By email</h2>
+    <h2>No account to delete</h2>
     <p>
-      If you cannot sign in, email us from the address associated with your account:
-    </p>
-    <p>
-      <a class="button" href="mailto:shooaibhaidari25@gmail.com?subject=StudyNexa%20account%20deletion%20request&amp;body=Please%20delete%20my%20StudyNexa%20account.%0A%0AAccount%20email%3A%20%0AReason%20(optional)%3A%20">
-        Email a deletion request
-      </a>
-    </p>
-    <p>
-      Use the subject “StudyNexa account deletion request” and include the email address
-      or account identifier you used. We may ask you to verify control of the account
-      before deleting it. Do not send your password.
-    </p>
-
-    <h2>What is deleted</h2>
-    <ul>
-      <li>Your Supabase Auth account and profile.</li>
-      <li>Cloud rows owned by your account, including cloud backups and cloud study data.</li>
-      <li>Your AI usage and entitlement records, except records we must retain for tax, accounting, fraud prevention or legal compliance.</li>
-      <li>Account-linked support metadata, subject to the retention rules in the Privacy Policy.</li>
-    </ul>
-    <p>
-      Purchase records may be retained in de-identified form where required by law.
-      Deleting your StudyNexa account does not cancel a Google Play subscription; cancel
-      it in Google Play.
-    </p>
-
-    <h2>Processing time</h2>
-    <p>
-      Verified deletion requests are processed within 30 days. You will receive a
-      confirmation when the request is processed.
+      This release does not create a Supabase account, cloud backup, AI history or
+      purchase record. If a future release enables accounts or cloud features, an
+      authenticated deletion method and updated instructions will be provided before
+      those features are activated.
     </p>
 
     <h2>Contact</h2>
     <p>
-      Sajad Hussain Azizi (Haidari Technologies), France<br>
-      Email: <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>
+      If you have a privacy or deletion question, email:
+      <a href="mailto:shooaibhaidari25@gmail.com">shooaibhaidari25@gmail.com</a>.
     </p>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© <span id="year">2026</span> StudyNexa — Haidari Technologies</span>
+      <span>© 2026 StudyNexa — Haidari Technologies</span>
       <span>
+        <a href="home.html">Home</a>
         <a href="index.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="delete-account.html">Delete account</a>
+        <a href="delete-account.html">Delete data</a>
       </span>
     </div>
   </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
